@@ -8,7 +8,7 @@ Interested in developing security tools, exploring new technologies and continuo
 
 <p align="left">
   <a href="https://cp.certmetrics.com/CompTIA/en/public/verify/credential/32519a97e05b44b2ba63d975358da1de">
-    <img src="./assets/sec" width="120" alt="CompTIA Security+"/>
+    <img src="./assets/sec.png" width="120" alt="CompTIA Security+"/>
   </a>
   <a href="https://learn.microsoft.com/en-gb/users/macieksep/credentials/871d100b1a446cb1">
     <img src="./assets/sc900.png" width="120" alt="SC-900"/>
