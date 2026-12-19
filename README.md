@@ -7,7 +7,16 @@ Interested in developing security tools, exploring new technologies and continuo
 ## 🏅 Certifications
 
 <p align="left">
-  <a href="LINK_DO_CERTYFIKATU">
-    <img src="LINK_DO_IKONY" width="100" alt="Certificate Name"/>
+  <a href="https://cp.certmetrics.com/CompTIA/en/public/verify/credential/32519a97e05b44b2ba63d975358da1de">
+    <img src="./assets/sec.png" width="60" alt="CompTIA Security+"/>
+  </a>
+  <a href="https://learn.microsoft.com/en-gb/users/macieksep/credentials/871d100b1a446cb1">
+    <img src="./assets/sc900.png" width="60" alt="SC-900"/>
+  </a>
+  <a href="https://learn.microsoft.com/en-us/users/macieksep/credentials/1f9d10d2e5686fdf">
+    <img src="./assets/az900.png" width="60" alt="AZ-900"/>
+  </a>
+  <a href="https://verify.openedg.org/?id=0Ubt.ZzXH.wgrf">
+    <img src="./assets/pcep.png" width="60" alt="PCEP"/>
   </a>
 </p>
